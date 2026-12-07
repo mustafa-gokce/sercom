@@ -229,3 +229,6 @@ Contributions follow the rules below, the layout of the repository and the tools
 
 ## Contributors
 ### [mustafa-gokce](https://github.com/mustafa-gokce) - Maintainer, Developer
+
+## License
+sercom is free to use for any purpose under the BSD Zero Clause License, without any warranty: see [LICENSE](LICENSE). Qt and the libraries under `dep/` keep their own licences.
